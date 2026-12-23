@@ -12,6 +12,7 @@ namespace RAII
 		~ScopeGuard() { _undoFunc(); }
 
 		template <typename Callable>
+		//[[nodiscard]] explicit
 		ScopeGuard(Callable&& undoFunc) noexcept : _undoFunc(std::forward<Callable>(undoFunc)) {}
 
 		ScopeGuard()                                      = delete;
