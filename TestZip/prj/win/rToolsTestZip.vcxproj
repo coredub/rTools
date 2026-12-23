@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{7212804E-633B-4C91-B0F8-DD0077007074}</ProjectGuid>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+    <Platform>x64</Platform>
+    <ProjectName>rToolsTestZip</ProjectName>
+  </PropertyGroup>
+
+  <PropertyGroup Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+
+  <Import Project="../../../VCProps/rMacros.props" />
+  <Import Project="rToolsTestZip-DLL.props" />
+  <Import Project="zipLibs-dll.props" />
+
+  <Target Name="Test" BeforeTargets="CustomBuild;ClCompile">
+    <Message Importance="High" Text="A Message - VCTargetsPath==$(VCTargetsPath)" />
+    <Message Importance="High" Text="---************************************---" />
+  </Target>
+
+  <PropertyGroup>
+    <OutDir>$(BINDIR)\</OutDir>
+    <IntDir>intermediate\$(Platform)\$(Configuration)\</IntDir>
+    <TargetName>$(ProjectName)$(Configuration)</TargetName>
+  </PropertyGroup>
+
+  <ItemDefinitionGroup>
+    <ClCompile>
+      <AdditionalIncludeDirectories>../../../rToolsLib/include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions Condition="'$(Configuration)|$(Platform)'=='Debug|x64'"  >USE_STD_FILE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <PreprocessorDefinitions Condition="'$(Configuration)|$(Platform)'=='Release|x64'">USE_STD_FILE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <!-- PreprocessorDefinitions Condition="'$(Configuration)|$(Platform)'=='Debug|x64'"  >USE_WIN_FILE;%(PreprocessorDefinitions)</PreprocessorDefinitions -->
+      <!-- PreprocessorDefinitions Condition="'$(Configuration)|$(Platform)'=='Release|x64'">USE_WIN_FILE;%(PreprocessorDefinitions)</PreprocessorDefinitions -->
+    </ClCompile>
+    <Link>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <AdditionalLibraryDirectories>$(LIBDIR);%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalDependencies Condition="'$(Configuration)|$(Platform)'=='Debug|x64'"  >rToolsLib$(Configuration).lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalDependencies Condition="'$(Configuration)|$(Platform)'=='Release|x64'">rToolsLib$(Configuration).lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+
+  <ItemGroup>
+    <ClCompile Include="../../main.cpp" />
+    <ClCompile Include="../../testStreams.cpp" />
+    <ClCompile Include="../../testZip.cpp" />
+    <ClCompile Include="../../TestPatchStream.cpp" />
+    <ClCompile Include="../../TestLoadFromMemory.cpp" />
+  </ItemGroup>
+
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+
+  <ImportGroup Label="ExtensionTargets" />
+
+</Project>

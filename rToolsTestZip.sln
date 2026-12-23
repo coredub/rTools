@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.33627.172
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "rToolsLib", "rToolsLib\prj\win\rToolsLib.vcxproj", "{218FEF4D-9E01-4315-B5A4-7313BBE2FD81}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "rToolsTestZip", "TestZip\prj\win\rToolsTestZip.vcxproj", "{7212804E-633B-4C91-B0F8-DD0077007074}"
+	ProjectSection(ProjectDependencies) = postProject
+		{218FEF4D-9E01-4315-B5A4-7313BBE2FD81} = {218FEF4D-9E01-4315-B5A4-7313BBE2FD81}
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{218FEF4D-9E01-4315-B5A4-7313BBE2FD81}.Debug|x64.ActiveCfg = Debug|x64
+		{218FEF4D-9E01-4315-B5A4-7313BBE2FD81}.Debug|x64.Build.0 = Debug|x64
+		{218FEF4D-9E01-4315-B5A4-7313BBE2FD81}.Release|x64.ActiveCfg = Release|x64
+		{218FEF4D-9E01-4315-B5A4-7313BBE2FD81}.Release|x64.Build.0 = Release|x64
+		{7212804E-633B-4C91-B0F8-DD0077007074}.Debug|x64.ActiveCfg = Debug|x64
+		{7212804E-633B-4C91-B0F8-DD0077007074}.Debug|x64.Build.0 = Debug|x64
+		{7212804E-633B-4C91-B0F8-DD0077007074}.Release|x64.ActiveCfg = Release|x64
+		{7212804E-633B-4C91-B0F8-DD0077007074}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		        SolutionGuid = {6C59E210-1BCC-46A6-8460-A5F961B03308}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+
+  <ItemDefinitionGroup>
+    <ClCompile>
+      <AdditionalIncludeDirectories>$(ProjectDir)../../include;$(ProjectDir)../../src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <!-- CompileAs>CompileAsCpp</CompileAs -->
+      <DisableSpecificWarnings>4996</DisableSpecificWarnings>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <!-- InlineFunctionExpansion>Disabled</InlineFunctionExpansion -->
+      <!-- RuntimeTypeInfo>true</RuntimeTypeInfo -->
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions Condition="'$(Configuration)|$(Platform)'=='Debug|x64'"  >USE_STD_FILE;RTOOLSLIB_EXPORTS;_CRT_SECURE_NO_WARNINGS;NOMINMAX;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <PreprocessorDefinitions Condition="'$(Configuration)|$(Platform)'=='Release|x64'">USE_STD_FILE;RTOOLSLIB_EXPORTS;_CRT_SECURE_NO_WARNINGS;NOMINMAX;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <!-- PreprocessorDefinitions Condition="'$(Configuration)|$(Platform)'=='Debug|x64'"  >USE_WIN_FILE;RTOOLSLIB_EXPORTS;_CRT_SECURE_NO_WARNINGS;NOMINMAX;%(PreprocessorDefinitions)</PreprocessorDefinitions -->
+      <!-- PreprocessorDefinitions Condition="'$(Configuration)|$(Platform)'=='Release|x64'">USE_WIN_FILE;RTOOLSLIB_EXPORTS;_CRT_SECURE_NO_WARNINGS;NOMINMAX;%(PreprocessorDefinitions)</PreprocessorDefinitions -->
+      <!--ObjectFileName>$(IntDir)</ObjectFileName -->
+
+      <!--AdditionalOptions>/Zc:sizedDealloc- %(AdditionalOptions)</AdditionalOptions -->
+    </ClCompile>
+    <Link>
+      <!--AdditionalOptions>/machine:x64 /NODEFAULTLIB:LIBCMT %(AdditionalOptions)</AdditionalOptions-->
+      <AdditionalOptions>/machine:x64 /NODEFAULTLIB %(AdditionalOptions)</AdditionalOptions>
+    </Link>
+  </ItemDefinitionGroup>
+
+</Project>

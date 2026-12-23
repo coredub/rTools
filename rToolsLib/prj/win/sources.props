@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+
+  <ItemGroup Label="Include">
+    <ClInclude Include="../../include/types.h" />
+    <ClInclude Include="../../include/common.h" />
+    <ClInclude Include="../../include/enum_flags.h" />
+    <ClInclude Include="../../include/early_return.h" />
+    <ClInclude Include="../../include/expect_or_return.h" />
+    <ClInclude Include="../../include/Expects_Ensures.h" />
+    <ClInclude Include="../../include/RAII/RAII_Resource.h" />
+    <ClInclude Include="../../include/RAII/handle_holder.h" />
+    <ClInclude Include="../../include/RAII/ScopeGuard.h" />
+  </ItemGroup>
+
+  <ItemGroup Label="mem_Include">
+    <ClInclude Include="../../include/mem/rmemory.h" />
+    <ClInclude Include="../../include/mem/non_null_shared.h" />
+    <ClInclude Include="../../include/mem/MemoryTools.h" />
+    <ClInclude Include="../../include/mem/ScopeAlloccator1024.hpp" />
+  </ItemGroup>
+
+  <ItemGroup Label="rutil_Include">
+    <ClInclude Include="../../include/rutil/StringUtils.h" />
+    <ClInclude Include="../../include/rutil/VectorUtils.h" />
+    <ClInclude Include="../../include/rutil/Watcher.h" />
+    <ClInclude Include="../../include/rutil/iTempDir.h" />
+  </ItemGroup>
+
+  <ItemGroup Label="dbg_Include">
+    <ClInclude Include="../../include/dbg/dbgUtils.h" />
+  </ItemGroup>
+
+  <ItemGroup Label="rStream_Include">
+    <ClInclude Include="../../include/rStream/iStream.h" />
+    <ClInclude Include="../../include/rStream/MemoryStream.h" />
+    <ClInclude Include="../../include/rStream/VectorStream.h" />
+    <ClInclude Include="../../include/rStream/ValidateStream.h" />
+    <ClInclude Include="../../include/rStream/StreamUtils.h" />
+    <ClInclude Include="../../include/rStream/SubStream.h" />
+    <ClInclude Include="../../include/rStream/ScopeStreamGuard.h" />
+    <ClInclude Include="../../include/rStream/DataStreamer.h" />
+    <ClInclude Include="../../include/rStream/NullDeviceStream.h" />
+  </ItemGroup>
+
+  <ItemGroup Label="rFile_Include">
+    <ClInclude Include="../../include/rFile/iFile.h" />
+    <ClInclude Include="../../include/rFile/iMemoryMappedFile.h" />
+    <ClInclude Include="../../include/rFile/PatchStream.h" />
+    <ClInclude Include="../../include/rFile/CommonFileUtils.h" />
+    <ClInclude Include="../../include/rFile/platforms/rFile.hpp" />
+    <ClInclude Include="../../include/rFile/platforms/rMemoryMappedFile.hpp" />
+    <ClInclude Include="../../include/rFile/platforms/FileUtils.h" />
+    <ClInclude Include="../../include/rFile/platforms/Std/StdFile.hpp" />
+    <ClInclude Include="../../include/rFile/platforms/Std/StdFileUtils.h" />
+    <ClInclude Include="../../include/rFile/platforms/Win/WinFile.hpp" />
+    <ClInclude Include="../../include/rFile/platforms/Win/WinMemoryMappedFile.hpp" />
+    <ClInclude Include="../../include/rFile/platforms/Win/WinFileUtils.h" />
+  </ItemGroup>
+
+  <ItemGroup Label="rZip_Include">
+    <ClInclude Include="../../include/rZip/rZip.h" />
+    <ClInclude Include="../../include/rZip/rZipUtils.h" />
+  </ItemGroup>
+
+  <ItemGroup Label="WinUtils_src_Include">
+    <ClInclude Include="../../src/WinUtils/WinUtils.h" />
+  </ItemGroup>
+
+  <ItemGroup Label="rStream_src_Include">
+    <ClInclude Include="../../src/rStream/VectorStreamImp.h" />
+    <ClInclude Include="../../src/rStream/MemoryStreamImp.h" />
+    <ClInclude Include="../../src/rStream/SubStreamImp.h" />
+    <ClInclude Include="../../src/rStream/NullDeviceStreamImp.h" />
+  </ItemGroup>
+
+  <ItemGroup Label="rFile_src_Include">
+    <ClInclude Include="../../src/rFile/fileMapping.h" />
+    <ClInclude Include="../../src/rFile/ReadPatchStreamImp.h" />
+    <ClInclude Include="../../src/rFile/platforms/Win/WinFileStreamMode.hpp" />
+    <ClInclude Include="../../src/rFile/platforms/Win/WinFileImp.h" />
+    <ClInclude Include="../../src/rFile/platforms/Win/WinMemoryMappedFileImp.h" />
+    <ClInclude Include="../../src/rFile/platforms/Std/StdFileStreamMode.hpp" />
+    <ClInclude Include="../../src/rFile/platforms/Std/StdFileStreamImp.hpp" />
+  </ItemGroup>
+
+  <ItemGroup Label="rZip_src_Include">
+    <ClInclude Include="../../src/rZip/rZipEntry.h" />
+    <ClInclude Include="../../src/rZip/rZipEntryReadStream.h" />
+    <ClInclude Include="../../src/rZip/rZipEntryReadStreamImp.h" />
+    <ClInclude Include="../../src/rZip/rZipSourceBase.h" />
+    <ClInclude Include="../../src/rZip/rZipSourceLayered.h" />
+    <ClInclude Include="../../src/rZip/rZipSourceStreamed.h" />
+    <ClInclude Include="../../src/rZip/rZipArchiveWorker.h" />
+    <ClInclude Include="../../src/rZip/rZipArchiveImp.h" />
+    <ClInclude Include="../../src/rZip/IZipEntryWatcherDelegate.h" />
+    <ClInclude Include="../../src/rZip/rZipEntryWatcherDelegate.h" />
+    <ClInclude Include="../../src/rZip/rZipInternalUtils.h" />
+  </ItemGroup>
+
+  <ItemGroup Label="rutil_src_Include">
+    <ClInclude Include="../../src/rutil/TempDirImpl.h" />
+  </ItemGroup>
+
+  <ItemGroup Label="rStreamImp">
+    <ClCompile Include="../../src/rStream/VectorStreamImp.cpp" />
+    <ClCompile Include="../../src/rStream/MemoryStreamImp.cpp" />
+    <ClCompile Include="../../src/rStream/StreamUtilsImp.cpp" />
+    <ClCompile Include="../../src/rStream/SubStreamImp.cpp" />
+    <ClCompile Include="../../src/rStream/PatchStreamUtilsImp.cpp" />
+    <ClCompile Include="../../src/rStream/DataStreamerImp.cpp" />
+    <ClCompile Include="../../src/rStream/NullDeviceStreamImp.cpp" />
+  </ItemGroup>
+
+  <ItemGroup Label="rFileImp">
+    <ClCompile Include="../../src/rFile/ReadPatchStreamImp.cpp" />
+    <ClCompile Include="../../src/rFile/CommonFileUtilsImp.cpp" />
+    <ClCompile Include="../../src/rFile/platforms/Win/WinFileImp.cpp" />
+    <ClCompile Include="../../src/rFile/platforms/Win/WinMemoryMappedFileImp.cpp" />
+    <ClCompile Include="../../src/rFile/platforms/Win/win_file_mapped_memory.cpp" />
+    <ClCompile Include="../../src/rFile/platforms/Win/WinFileUtils.cpp" />
+    <ClCompile Include="../../src/rFile/platforms/Std/StdFileStreamImp.cpp" />
+    <ClCompile Include="../../src/rFile/platforms/Std/StdFileUtilsImp.cpp" />
+  </ItemGroup>
+
+  <ItemGroup Label="rutilImp">
+    <ClCompile Include="../../src/rutil/TempDirImpl.cpp" />
+    <ClCompile Include="../../src/rutil/StringUtils.cpp" />
+  </ItemGroup>
+
+  <ItemGroup Label="WinUtilsImp">
+    <ClCompile Include="../../src/WinUtils/WinUtils.cpp" />
+  </ItemGroup>
+
+  <ItemGroup Label="rZipImp">
+    <ClCompile Include="../../src/rZip/rZipEntry.cpp" />
+    <ClCompile Include="../../src/rZip/rZipEntryReadStream.cpp" />
+    <ClCompile Include="../../src/rZip/rZipEntryReadStreamImp.cpp" />
+    <ClCompile Include="../../src/rZip/rZipSourceBase.cpp" />
+    <ClCompile Include="../../src/rZip/rZipSourceLayered.cpp" />
+    <ClCompile Include="../../src/rZip/rZipSourceStreamed.cpp" />
+    <ClCompile Include="../../src/rZip/rZipArchiveWorker.cpp" />
+    <ClCompile Include="../../src/rZip/rZipArchiveImp.cpp" />
+    <ClCompile Include="../../src/rZip/rZipEntryWatcherDelegate.cpp" />
+    <ClCompile Include="../../src/rZip/rZipInternalUtils.cpp" />
+    <ClCompile Include="../../src/rZip/rZipUtils.cpp" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Code">
+      <Extensions>cpp;c;cc;cxx;def;odl;idl;hpj;bat;asm;asmx;h;hh;hpp;hxx;hm;inl;inc;xsd</Extensions>
+    </Filter>
+    <Filter Include="Code\include" />
+    <Filter Include="Code\include\RAII" />
+    <Filter Include="Code\include\mem" />
+    <Filter Include="Code\include\rStream" />
+    <Filter Include="Code\include\rFile" />
+    <Filter Include="Code\include\rFile\platforms" />
+    <Filter Include="Code\include\rFile\platforms\Std" />
+    <Filter Include="Code\include\rFile\platforms\Win" />
+    <Filter Include="Code\include\rZip" />
+    <Filter Include="Code\include\rutil" />
+    <Filter Include="Code\include\dbg" />
+    <Filter Include="Code\src" />
+    <Filter Include="Code\src\WinUtils" />
+    <Filter Include="Code\src\rStream" />
+    <Filter Include="Code\src\rFile" />
+    <Filter Include="Code\src\rFile\platforms" />
+    <Filter Include="Code\src\rFile\platforms\Std" />
+    <Filter Include="Code\src\rFile\platforms\Win" />
+    <Filter Include="Code\src\rutil" />
+    <Filter Include="Code\src\rZip" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ClInclude Include="..\..\include\types.h">                                           <Filter>Code\include</Filter></ClInclude>
+    <ClInclude Include="..\..\include\common.h">                                          <Filter>Code\include</Filter></ClInclude>
+    <ClInclude Include="..\..\include\enum_flags.h">                                      <Filter>Code\include</Filter></ClInclude>
+    <ClInclude Include="..\..\include\early_return.h">                                    <Filter>Code\include</Filter></ClInclude>
+    <ClInclude Include="..\..\include\expect_or_return.h">                                <Filter>Code\include</Filter></ClInclude>
+    <ClInclude Include="..\..\include\Expects_Ensures.h">                                 <Filter>Code\include</Filter></ClInclude>
+    <ClInclude Include="..\..\include\RAII\RAII_Resource.h">                              <Filter>Code\include\RAII</Filter></ClInclude>
+    <ClInclude Include="..\..\include\RAII\handle_holder.h">                              <Filter>Code\include\RAII</Filter></ClInclude>
+    <ClInclude Include="..\..\include\RAII\ScopeGuard.h">                                 <Filter>Code\include\RAII</Filter></ClInclude>
+    <ClInclude Include="..\..\include\mem\rmemory.h">                                     <Filter>Code\include\mem</Filter></ClInclude>
+    <ClInclude Include="..\..\include\mem\non_null_shared.h">                             <Filter>Code\include\mem</Filter></ClInclude>
+    <ClInclude Include="..\..\include\mem\MemoryTools.h">                                 <Filter>Code\include\rutil</Filter></ClInclude>
+    <ClInclude Include="..\..\include\mem\ScopeAlloccator1024.hpp">                       <Filter>Code\include\mem</Filter></ClInclude>
+    <ClInclude Include="..\..\include\rutil\StringUtils.h">                               <Filter>Code\include\rutil</Filter></ClInclude>
+    <ClInclude Include="..\..\include\rutil\VectorUtils.h">                               <Filter>Code\include\rutil</Filter></ClInclude>
+    <ClInclude Include="..\..\include\rutil\Watcher.h">                                   <Filter>Code\include\rutil</Filter></ClInclude>
+    <ClInclude Include="..\..\include\rutil\iTempDir.h">                                  <Filter>Code\include\rutil</Filter></ClInclude>
+    <ClInclude Include="..\..\include\dbg\dbgUtils.h">                                    <Filter>Code\include\dbg</Filter></ClInclude>
+    <ClInclude Include="..\..\include\rStream\iStream.h">                                 <Filter>Code\include\rStream</Filter></ClInclude>
+    <ClInclude Include="..\..\include\rStream\MemoryStream.h">                            <Filter>Code\include\rStream</Filter></ClInclude>
+    <ClInclude Include="..\..\include\rStream\VectorStream.h">                            <Filter>Code\include\rStream</Filter></ClInclude>
+    <ClInclude Include="..\..\include\rStream\ValidateStream.h">                          <Filter>Code\include\rStream</Filter></ClInclude>
+    <ClInclude Include="..\..\include\rStream\StreamUtils.h">                             <Filter>Code\include\rStream</Filter></ClInclude>
+    <ClInclude Include="..\..\include\rStream\SubStream.h">                               <Filter>Code\include\rStream</Filter></ClInclude>
+    <ClInclude Include="..\..\include\rStream\ScopeStreamGuard.h">                        <Filter>Code\include\rStream</Filter></ClInclude>
+    <ClInclude Include="..\..\include\rStream\DataStreamer.h">                            <Filter>Code\include\rStream</Filter></ClInclude>
+    <ClInclude Include="..\..\include\rStream\NullDeviceStream.h">                        <Filter>Code\include\rStream</Filter></ClInclude>
+    <ClInclude Include="..\..\include\rFile\iFile.h">                                     <Filter>Code\include\rFile</Filter></ClInclude>
+    <ClInclude Include="..\..\include\rFile\iMemoryMappedFile.h">                         <Filter>Code\include\rFile</Filter></ClInclude>
+
+    <ClInclude Include="..\..\include\rFile\platforms\rFile.hpp">                         <Filter>Code\include\rFile\platforms</Filter></ClInclude>
+    <ClInclude Include="..\..\include\rFile\platforms\rMemoryMappedFile.hpp">             <Filter>Code\include\rFile\platforms</Filter></ClInclude>
+    <ClInclude Include="..\..\include\rFile\platforms\FileUtils.h">                       <Filter>Code\include\rFile\platforms</Filter></ClInclude>
+
+    <ClInclude Include="..\..\include\rFile\PatchStream.h">                               <Filter>Code\include\rFile</Filter></ClInclude>
+    <ClInclude Include="..\..\include\rFile\CommonFileUtils.h">                           <Filter>Code\include\rFile</Filter></ClInclude>
+
+    <ClInclude Include="..\..\include\rFile\platforms\Std\StdFile.hpp">                   <Filter>Code\include\rFile\platforms\Std</Filter></ClInclude>
+    <ClInclude Include="..\..\include\rFile\platforms\Std\StdFileUtils.h">                <Filter>Code\include\rFile\platforms\Std</Filter></ClInclude>
+    <ClInclude Include="..\..\include\rFile\platforms\Win\WinFile.hpp">                   <Filter>Code\include\rFile\platforms\Win</Filter></ClInclude>
+    <ClInclude Include="..\..\include\rFile\platforms\Win\WinMemoryMappedFile.hpp">       <Filter>Code\include\rFile\platforms\Win</Filter></ClInclude>
+    <ClInclude Include="..\..\include\rFile\platforms\Win\WinFileUtils.h">                <Filter>Code\include\rFile\platforms\Win</Filter></ClInclude>
+
+    <ClInclude Include="..\..\include\rZip\rZip.h">                                       <Filter>Code\include\rZip</Filter></ClInclude>
+    <ClInclude Include="..\..\include\rZip\rZipUtils.h">                                  <Filter>Code\include\rZip</Filter></ClInclude>
+
+    <ClInclude Include="..\..\src\WinUtils\WinUtils.h">                                   <Filter>Code\src\WinUtils</Filter></ClInclude>
+    <ClInclude Include="..\..\src\rStream\VectorStreamImp.h">                             <Filter>Code\src\rStream</Filter></ClInclude>
+    <ClInclude Include="..\..\src\rStream\MemoryStreamImp.h">                             <Filter>Code\src\rStream</Filter></ClInclude>
+    <ClInclude Include="..\..\src\rStream\SubStreamImp.h">                                <Filter>Code\src\rStream</Filter></ClInclude>
+    <ClInclude Include="..\..\src\rStream\NullDeviceStreamImp.h">                         <Filter>Code\src\rStream</Filter></ClInclude>
+
+    <ClInclude Include="..\..\src\rFile\fileMapping.h">                                   <Filter>Code\src\rFile</Filter></ClInclude>
+    <ClInclude Include="..\..\src\rFile\ReadPatchStreamImp.h">                            <Filter>Code\src\rFile</Filter></ClInclude>
+    <ClInclude Include="..\..\src\rFile\platforms\Win\WinFileStreamMode.hpp">             <Filter>Code\src\rFile\platforms\Win</Filter></ClInclude>
+    <ClInclude Include="..\..\src\rFile\platforms\Win\WinFileImp.h">                      <Filter>Code\src\rFile\platforms\Win</Filter></ClInclude>
+    <ClInclude Include="..\..\src\rFile\platforms\Win\WinMemoryMappedFileImp.h">          <Filter>Code\src\rFile\platforms\Win</Filter></ClInclude>
+    <ClInclude Include="..\..\src\rFile\platforms\Std\StdFileStreamMode.hpp">             <Filter>Code\src\rFile\platforms\Std</Filter></ClInclude>
+    <ClInclude Include="..\..\src\rFile\platforms\Std\StdFileStreamImp.hpp">              <Filter>Code\src\rFile\platforms\Std</Filter></ClInclude>
+
+    <ClInclude Include="..\..\src\rutil\TempDirImpl.h">                                   <Filter>Code\src\rutil</Filter></ClInclude>
+
+    <ClInclude Include="..\..\src\rZip\rZipEntry.h">                                      <Filter>Code\src\rZip</Filter></ClInclude>
+    <ClInclude Include="..\..\src\rZip\rZipEntryReadStream.h">                            <Filter>Code\src\rZip</Filter></ClInclude>
+    <ClInclude Include="..\..\src\rZip\rZipEntryReadStreamImp.h">                         <Filter>Code\src\rZip</Filter></ClInclude>
+    <ClInclude Include="..\..\src\rZip\rZipSourceBase.h">                                 <Filter>Code\src\rZip</Filter></ClInclude>
+    <ClInclude Include="..\..\src\rZip\rZipSourceLayered.h">                              <Filter>Code\src\rZip</Filter></ClInclude>
+    <ClInclude Include="..\..\src\rZip\rZipSourceStreamed.h">                             <Filter>Code\src\rZip</Filter></ClInclude>
+    <ClInclude Include="..\..\src\rZip\rZipInternalUtils.h">                              <Filter>Code\src\rZip</Filter></ClInclude>
+    <ClInclude Include="..\..\src\rZip\rZipArchiveWorker.h">                              <Filter>Code\src\rZip</Filter></ClInclude>
+    <ClInclude Include="..\..\src\rZip\rZipArchiveImp.h">                                 <Filter>Code\src\rZip</Filter></ClInclude>
+    <ClInclude Include="..\..\src\rZip\IZipEntryWatcherDelegate.h">                       <Filter>Code\src\rZip</Filter></ClInclude>
+    <ClInclude Include="..\..\src\rZip\rZipEntryWatcherDelegate.h">                       <Filter>Code\src\rZip</Filter></ClInclude>
+  </ItemGroup>
+
+  <ItemGroup>
+    <ClCompile Include="..\..\src\WinUtils\WinUtils.cpp">                                 <Filter>Code\src\WinUtils</Filter></ClCompile>
+
+    <ClCompile Include="..\..\src\rStream\VectorStreamImp.cpp">                           <Filter>Code\src\rStream</Filter></ClCompile>
+    <ClCompile Include="..\..\src\rStream\MemoryStreamImp.cpp">                           <Filter>Code\src\rStream</Filter></ClCompile>
+    <ClCompile Include="..\..\src\rStream\StreamUtilsImp.cpp">                            <Filter>Code\src\rStream</Filter></ClCompile>
+    <ClCompile Include="..\..\src\rStream\SubStreamImp.cpp">                              <Filter>Code\src\rStream</Filter></ClCompile>
+    <ClCompile Include="..\..\src\rStream\PatchStreamUtilsImp.cpp">                       <Filter>Code\src\rStream</Filter></ClCompile>
+    <ClCompile Include="..\..\src\rStream\DataStreamerImp.cpp">                           <Filter>Code\src\rStream</Filter></ClCompile>
+    <ClCompile Include="..\..\src\rStream\NullDeviceStreamImp.cpp">                       <Filter>Code\src\rStream</Filter></ClCompile>
+
+    <ClCompile Include="..\..\src\rFile\ReadPatchStreamImp.cpp">                          <Filter>Code\src\rFile</Filter></ClCompile>
+    <ClCompile Include="..\..\src\rFile\CommonFileUtilsImp.cpp">                          <Filter>Code\src\rFile</Filter></ClCompile>
+    <ClCompile Include="..\..\src\rFile\platforms\Win\WinFileImp.cpp">                    <Filter>Code\src\rFile\platforms\Win</Filter></ClCompile>
+    <ClCompile Include="..\..\src\rFile\platforms\Win\win_file_mapped_memory.cpp">        <Filter>Code\src\rFile\platforms\Win</Filter></ClCompile>
+    <ClCompile Include="..\..\src\rFile\platforms\Win\WinMemoryMappedFileImp.cpp">        <Filter>Code\src\rFile\platforms\Win</Filter></ClCompile>
+    <ClCompile Include="..\..\src\rFile\platforms\Win\WinFileUtils.cpp">                  <Filter>Code\src\rFile\platforms\Win</Filter></ClCompile>
+    <ClCompile Include="..\..\src\rFile\platforms\Std\StdFileStreamImp.cpp">              <Filter>Code\src\rFile\platforms\Std</Filter></ClCompile>
+    <ClCompile Include="..\..\src\rFile\platforms\Std\StdFileUtilsImp.cpp">               <Filter>Code\src\rFile\platforms\Std</Filter></ClCompile>
+
+    <ClCompile Include="..\..\src\rutil\TempDirImpl.cpp">                                 <Filter>Code\src\rutil</Filter></ClCompile>
+    <ClCompile Include="..\..\src\rutil\StringUtils.cpp">                                 <Filter>Code\src\rutil</Filter></ClCompile>
+
+    <ClCompile Include="..\..\src\rZip\rZipEntry.cpp">                                    <Filter>Code\src\rZip</Filter></ClCompile>
+    <ClCompile Include="..\..\src\rZip\rZipEntryReadStream.cpp">                          <Filter>Code\src\rZip</Filter></ClCompile>
+    <ClCompile Include="..\..\src\rZip\rZipEntryReadStreamImp.cpp">                       <Filter>Code\src\rZip</Filter></ClCompile>
+    <ClCompile Include="..\..\src\rZip\rZipSourceBase.cpp">                               <Filter>Code\src\rZip</Filter></ClCompile>
+    <ClCompile Include="..\..\src\rZip\rZipSourceLayered.cpp">                            <Filter>Code\src\rZip</Filter></ClCompile>
+    <ClCompile Include="..\..\src\rZip\rZipSourceStreamed.cpp">                           <Filter>Code\src\rZip</Filter></ClCompile>
+    <ClCompile Include="..\..\src\rZip\rZipArchiveWorker.cpp">                            <Filter>Code\src\rZip</Filter></ClCompile>
+    <ClCompile Include="..\..\src\rZip\rZipArchiveImp.cpp">                               <Filter>Code\src\rZip</Filter></ClCompile>
+    <ClCompile Include="..\..\src\rZip\rZipEntryWatcherDelegate.cpp">                     <Filter>Code\src\rZip</Filter></ClCompile>
+    <ClCompile Include="..\..\src\rZip\rZipInternalUtils.cpp">                            <Filter>Code\src\rZip</Filter></ClCompile>
+    <ClCompile Include="..\..\src\rZip\rZipUtils.cpp">                                    <Filter>Code\src\rZip</Filter></ClCompile>
+  </ItemGroup>
+</Project>

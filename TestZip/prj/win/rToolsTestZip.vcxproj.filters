@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Code">
+      <Extensions>cpp;c;cc;cxx;def;odl;idl;hpj;bat;asm;asmx;h;hh;hpp;hxx;hm;inl;inc;xsd</Extensions>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="../../main.cpp">                 <Filter>Code</Filter></ClCompile>
+    <ClCompile Include="../../testStreams.cpp">          <Filter>Code</Filter></ClCompile>
+    <ClCompile Include="../../testZip.cpp">              <Filter>Code</Filter></ClCompile>
+    <ClCompile Include="../../TestPatchStream.cpp">      <Filter>Code</Filter></ClCompile>
+    <ClCompile Include="../../TestLoadFromMemory.cpp">   <Filter>Code</Filter></ClCompile>
+  </ItemGroup>
+</Project>
